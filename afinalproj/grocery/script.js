@@ -1,43 +1,36 @@
-const checklist = document.getElementById("checklist");
-const checklistForm = document.getElementById("checklist-form");
+
+// Get the form and checklist elements
+const form = document.getElementById("checklist-form");
 const itemInput = document.getElementById("item-input");
+const checklist = document.getElementById("checklist");
 
+// Listen for form submission
+form.addEventListener("submit", function(event) {
+    // Prevent the page from refreshing
+    event.preventDefault();
 
-function displayItems() {
+    // Get the user's input
+    const item = itemInput.value.trim();
 
-    checklist.innerHTML = "";
-    checklistItems.forEach(function(item) {
-        const listItem = document.createElement("li");
+    // Make sure the input is not empty
+    if (item === "") {
+        return;
+    }
 
-        listItem.textContent = item;
+    // Create a new list item
+    const listItem = document.createElement("li");
 
-        checklist.appendChild(listItem);
-});
-}
+    // Add the grocery item to the list
+    listItem.textContent = item;
 
+    // Add the list item to the checklist
+    checklist.appendChild(listItem);
 
-
-checklistForm.addEventListener("submit", function(event) {
-event.preventDefault();
-
-
-const newItem = itemInput.value.trim();
-
-
-if (newItem !== "") {
-    checklistItems.push(newItem);
-
-    
-    displayItems();
-
-    
+    // Clear the input field
     itemInput.value = "";
 
-    
+    // Put the cursor back in the input field
     itemInput.focus();
-}
-
-
 });
 
 
