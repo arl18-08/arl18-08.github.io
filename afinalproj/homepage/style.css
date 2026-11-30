@@ -1,26 +1,25 @@
 /* ai promt asking for light magenta background, navy background for header and magenta for buttons. all text centered*/
 
 
-/* Overall webpage styling */
 body {
-    background-color: #FCE4F3; /* Very light magenta */
+    background-color: #FCE4F3; 
     text-align: center;
     font-family: 'Georgia', serif;
     margin: 20px;
 }
 
-/* Header styling */
+
 header {
     background-color: navy;
-    color: #8B005D; /* Deep magenta writing */
+    color: #8B005D; 
     padding: 25px;
     text-align: center;
     margin-bottom: 25px;
 }
 
-/* Div styling */
+
 div {
-    background-color: #8B005D; /* Deep magenta */
+    background-color: #8B005D; 
     color: white;
     padding: 20px;
     margin: 15px auto;
@@ -29,7 +28,7 @@ div {
     border-radius: 8px;
 }
 
-/* Center all headings and paragraphs */
+
 h1, h2, h3, p {
     text-align: center;
 }
