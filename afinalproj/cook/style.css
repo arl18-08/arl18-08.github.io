@@ -22,7 +22,6 @@ body {
     padding: 40px 20px;
 }
 
-/* Main page heading */
 header h1 {
     background-color: #101b3f;
     color: white;
@@ -36,13 +35,11 @@ header h1 {
     box-shadow: 0 5px 15px rgba(16, 27, 63, 0.2);
 }
 
-/* Main content */
 main {
     max-width: 700px;
     margin: 0 auto;
 }
 
-/* Clickable recipe headings */
 .header {
     background-color: white;
     padding: 22px;
@@ -69,7 +66,6 @@ h2 {
     font-weight: 700;
 }
 
-/* Recipe content boxes */
 .textbox {
     display: none;
     background-color: white;
@@ -80,7 +76,6 @@ h2 {
     text-align: left;
 }
 
-/* Recipe section headings */
 h3 {
     color: #a00078;
     font-size: 1.3rem;
@@ -93,7 +88,6 @@ h3 {
     margin-top: 0;
 }
 
-/* Ingredients and instructions */
 ul, ol {
     margin: 15px 0 25px;
     padding-left: 0;
@@ -103,7 +97,6 @@ ul, ol {
     gap: 12px;
 }
 
-/* Individual ingredients and instructions */
 li {
     background-color: #fceefa;
     color: #101b3f;
@@ -119,7 +112,6 @@ li:hover {
     background-color: #f5d9ef;
 }
 
-/* Number the instructions */
 ol {
     counter-reset: recipe-step;
 }
@@ -134,7 +126,6 @@ ol li::before {
     font-weight: 800;
 }
 
-/* Mobile responsiveness */
 @media (max-width: 480px) {
     body {
         padding: 25px 15px;
