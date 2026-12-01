@@ -5,3 +5,164 @@
 .textbox.show {
     display: block;
 }
+
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    background-color: #fceefa;
+    color: #101b3f;
+    text-align: center;
+    min-height: 100vh;
+    padding: 40px 20px;
+}
+
+/* Main page heading */
+header h1 {
+    background-color: #101b3f;
+    color: white;
+    padding: 30px 20px;
+    border-radius: 15px;
+    font-size: 2.5rem;
+    font-weight: 800;
+    letter-spacing: 1px;
+    max-width: 700px;
+    margin: 0 auto 30px;
+    box-shadow: 0 5px 15px rgba(16, 27, 63, 0.2);
+}
+
+/* Main content */
+main {
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+/* Clickable recipe headings */
+.header {
+    background-color: white;
+    padding: 22px;
+    margin-bottom: 15px;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(16, 27, 63, 0.1);
+    cursor: pointer;
+    transition: background-color 0.3s, transform 0.2s, box-shadow 0.3s;
+}
+
+.header:hover {
+    background-color: #f5d9ef;
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(16, 27, 63, 0.15);
+}
+
+.header:active {
+    transform: translateY(0);
+}
+
+h2 {
+    color: #101b3f;
+    font-size: 1.7rem;
+    font-weight: 700;
+}
+
+/* Recipe content boxes */
+.textbox {
+    display: none;
+    background-color: white;
+    padding: 30px;
+    margin: 0 auto 25px;
+    border-radius: 18px;
+    box-shadow: 0 8px 25px rgba(16, 27, 63, 0.12);
+    text-align: left;
+}
+
+/* Recipe section headings */
+h3 {
+    color: #a00078;
+    font-size: 1.3rem;
+    font-weight: 600;
+    margin-bottom: 15px;
+    margin-top: 15px;
+}
+
+.textbox h3:first-child {
+    margin-top: 0;
+}
+
+/* Ingredients and instructions */
+ul, ol {
+    margin: 15px 0 25px;
+    padding-left: 0;
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+/* Individual ingredients and instructions */
+li {
+    background-color: #fceefa;
+    color: #101b3f;
+    padding: 14px;
+    border-left: 5px solid #a00078;
+    border-radius: 8px;
+    font-size: 1rem;
+    font-weight: 500;
+    transition: background-color 0.3s;
+}
+
+li:hover {
+    background-color: #f5d9ef;
+}
+
+/* Number the instructions */
+ol {
+    counter-reset: recipe-step;
+}
+
+ol li {
+    counter-increment: recipe-step;
+}
+
+ol li::before {
+    content: counter(recipe-step) ". ";
+    color: #a00078;
+    font-weight: 800;
+}
+
+/* Mobile responsiveness */
+@media (max-width: 480px) {
+    body {
+        padding: 25px 15px;
+    }
+
+    header h1 {
+        font-size: 1.8rem;
+        padding: 22px 15px;
+    }
+
+    .header {
+        padding: 18px;
+    }
+
+    h2 {
+        font-size: 1.4rem;
+    }
+
+    h3 {
+        font-size: 1.1rem;
+    }
+
+    .textbox {
+        padding: 22px 18px;
+    }
+
+    li {
+        padding: 12px;
+        font-size: 0.95rem;
+    }
+}
