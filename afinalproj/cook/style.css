@@ -1,0 +1,7 @@
+.textbox {
+    display: none;
+}
+
+.textbox.show {
+    display: block;
+}
