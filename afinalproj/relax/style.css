@@ -14,7 +14,7 @@ main {
     gap: 25px;
 }
 
-/* Each album image is its own clickable box */
+
 main a {
     display: block;
     width: 180px;
@@ -26,7 +26,7 @@ main a {
     transition: transform 0.3s, box-shadow 0.3s;
 }
 
-/* Album images fill their boxes */
+
 main img {
     display: block;
     width: 100%;
@@ -36,7 +36,7 @@ main img {
     transition: transform 0.3s;
 }
 
-/* Hover effect */
+
 main a:hover {
     transform: translateY(-7px);
     box-shadow: 0 10px 20px rgba(160, 0, 120, 0.25);
@@ -46,13 +46,13 @@ main a:hover img {
     transform: scale(1.08);
 }
 
-/* Keyboard accessibility */
+
 main a:focus-visible {
     outline: 3px solid #a00078;
     outline-offset: 5px;
 }
 
-/* Mobile responsiveness */
+
 @media (max-width: 480px) {
     main {
         padding: 15px 5px;
