@@ -1,5 +1,6 @@
+/*css mostly copying from previous css files. ai used to polish and add touches to align with other files in the proj*/
 
-* {
+*{
     box-sizing: border-box;
     margin: 0;
     padding: 0;
@@ -15,7 +16,6 @@ body {
     padding: 40px 20px;
 }
 
-/* Main heading */
 header h1 {
     background-color: #101b3f;
     color: white;
@@ -29,7 +29,6 @@ header h1 {
     box-shadow: 0 5px 15px rgba(16, 27, 63, 0.2);
 }
 
-/* Subtitle */
 h3 {
     color: #a00078;
     font-size: 1.3rem;
@@ -37,7 +36,6 @@ h3 {
     margin-bottom: 30px;
 }
 
-/* Music album layout */
 main {
     max-width: 900px;
     margin: 0 auto;
@@ -53,7 +51,6 @@ main {
     gap: 25px;
 }
 
-/* Album links */
 main a {
     display: block;
     width: 180px;
@@ -63,7 +60,6 @@ main a {
     transition: transform 0.3s, box-shadow 0.3s;
 }
 
-/* Album images */
 main img {
     display: block;
     width: 100%;
@@ -72,7 +68,6 @@ main img {
     transition: transform 0.3s;
 }
 
-/* Hover effects */
 main a:hover {
     transform: translateY(-7px);
     box-shadow: 0 10px 20px rgba(160, 0, 120, 0.25);
@@ -82,13 +77,11 @@ main a:hover img {
     transform: scale(1.05);
 }
 
-/* Keyboard accessibility */
 main a:focus-visible {
     outline: 3px solid #a00078;
     outline-offset: 5px;
 }
 
-/* Mobile responsiveness */
 @media (max-width: 480px) {
     body {
         padding: 25px 15px;
