@@ -65,3 +65,114 @@ main a:focus-visible {
     }
 }
 
+
+
+
+/* css try 1
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    background-color: #fceefa;
+    color: #101b3f;
+    text-align: center;
+    min-height: 100vh;
+    padding: 40px 20px;
+}
+
+header h1 {
+    background-color: #101b3f;
+    color: white;
+    padding: 30px 20px;
+    border-radius: 15px;
+    font-size: 2.5rem;
+    font-weight: 800;
+    letter-spacing: 1px;
+    max-width: 700px;
+    margin: 0 auto 25px;
+    box-shadow: 0 5px 15px rgba(16, 27, 63, 0.2);
+}
+
+h3 {
+    color: #a00078;
+    font-size: 1.3rem;
+    font-weight: 600;
+    margin-bottom: 30px;
+}
+
+main {
+    max-width: 900px;
+    margin: 0 auto;
+    background-color: white;
+    padding: 35px;
+    border-radius: 18px;
+    box-shadow: 0 8px 25px rgba(16, 27, 63, 0.12);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+main a {
+    display: block;
+    width: 180px;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(16, 27, 63, 0.15);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+main img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    transition: transform 0.3s;
+}
+
+
+main a:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 10px 20px rgba(160, 0, 120, 0.25);
+}
+
+main a:hover img {
+    transform: scale(1.05);
+}
+
+main a:focus-visible {
+    outline: 3px solid #a00078;
+    outline-offset: 5px;
+}
+
+@media (max-width: 480px) {
+    body {
+        padding: 25px 15px;
+    }
+
+    header h1 {
+        font-size: 1.8rem;
+        padding: 22px 15px;
+    }
+
+    h3 {
+        font-size: 1.1rem;
+    }
+
+    main {
+        padding: 20px 15px;
+        gap: 18px;
+    }
+
+    main a {
+        width: min(100%, 220px);
+    }
+}
+*/
