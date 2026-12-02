@@ -1,0 +1,9 @@
+/* logic from cook */
+
+.textbox {
+    display: none;
+}
+
+.textbox.show {
+    display: block;
+}
