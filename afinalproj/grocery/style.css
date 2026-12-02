@@ -164,3 +164,33 @@ li:hover {
         font-size: 1.1rem;
     }
 }
+
+
+.home-button {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+
+    display: inline-block;
+    background-color: #a00078;
+    color: white;
+    text-decoration: none;
+    border: none;
+    border-radius: 10px;
+    padding: 13px 25px;
+    font-family: 'Poppins', sans-serif;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s, transform 0.2s;
+    z-index: 1000;
+}
+
+.home-button:hover {
+    background-color: #101b3f;
+    transform: translateY(-2px);
+}
+
+.home-button:active {
+    transform: translateY(0);
+}
