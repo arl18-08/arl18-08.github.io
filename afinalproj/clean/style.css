@@ -7,3 +7,133 @@
 .textbox.show {
     display: block;
 }
+
+
+
+/* General page styling */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    background-color: #fceefa;
+    color: #101b3f;
+    text-align: center;
+    min-height: 100vh;
+    padding: 40px 20px;
+}
+
+/* Header styling */
+header h1 {
+    background-color: #101b3f;
+    color: white;
+    padding: 30px 20px;
+    border-radius: 15px;
+    font-size: 2.5rem;
+    font-weight: 800;
+    letter-spacing: 1px;
+    max-width: 700px;
+    margin: 0 auto 25px;
+    box-shadow: 0 5px 15px rgba(16, 27, 63, 0.2);
+}
+
+/* Main content */
+main {
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+/* Cleaning checklist */
+ul {
+    list-style: none;
+    margin-top: 30px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    background-color: white;
+    padding: 30px;
+    border-radius: 18px;
+    box-shadow: 0 8px 25px rgba(16, 27, 63, 0.12);
+}
+
+li {
+    background-color: #fceefa;
+    color: #101b3f;
+    padding: 16px;
+    border-left: 5px solid #a00078;
+    border-radius: 8px;
+    font-size: 1.1rem;
+    font-weight: 500;
+    text-align: center;
+    transition: background-color 0.3s, transform 0.2s;
+    cursor: pointer;
+}
+
+li:hover {
+    background-color: #f5d9ef;
+    transform: translateY(-2px);
+}
+
+/* Congratulations message */
+.textbox {
+    display: none;
+    background-color: white;
+    padding: 35px;
+    margin-top: 25px;
+    border-radius: 18px;
+    box-shadow: 0 8px 25px rgba(16, 27, 63, 0.12);
+}
+
+.textbox h3 {
+    color: #a00078;
+    font-size: 1.5rem;
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+
+.textbox p {
+    color: #101b3f;
+    font-size: 1.05rem;
+    line-height: 1.6;
+    margin-bottom: 10px;
+}
+
+/* Completed cleaning items */
+li.completed {
+    background-color: #e8b5dc;
+    color: #101b3f;
+    text-decoration: line-through;
+    border-left-color: #101b3f;
+}
+
+/* Mobile-friendly styling */
+@media (max-width: 480px) {
+    body {
+        padding: 25px 15px;
+    }
+
+    header h1 {
+        font-size: 1.8rem;
+        padding: 22px 15px;
+    }
+
+    ul {
+        padding: 20px 15px;
+    }
+
+    li {
+        font-size: 1rem;
+        padding: 14px;
+    }
+
+    .textbox {
+        padding: 25px 18px;
+    }
+
+    .textbox h3 {
+        font-size: 1.2rem;
+    }
+}
