@@ -5,9 +5,10 @@ const items= [
     "take out the trash",
     "clean the bathroom",
     "scrub the toilet",
-    "dust"
-    "do the laundry"
+    "dust",
+    "do the laundry",
 ];
+
 function start() {
     const list = document.getElementById("list");
 
@@ -22,11 +23,11 @@ function start() {
 
         checkbox.onchange= function() {
             if (checkbox.checked) {
-                span.style.textDecoration = "line-through";
-        } 
-        else {
-            span.style.textDecoration = "none";
-        }
+             span.style.textDecoration = "line-through";
+             } 
+             else {
+             span.style.textDecoration = "none";
+             }   
         };
 
         li.appendChild(checkbox);
