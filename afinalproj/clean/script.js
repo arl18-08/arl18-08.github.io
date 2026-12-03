@@ -21,6 +21,7 @@ function start() {
         span.innerText= " " + items[i];
         
        li.addEventListener ('click', (event) => {
+        console.log("hello");
         if(span.style.textDecoration === "line-through")
         {
             span.style.textDecoration = "none";
