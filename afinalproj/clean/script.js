@@ -43,7 +43,7 @@ function start() {
     };
 
         li.appendChild(span);
-        li.appendChild(li);
+        list.appendChild(li);
 }
 
 
