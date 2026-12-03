@@ -36,3 +36,10 @@ function start() {
     }
 
 }
+
+if(checkbox.checked) {
+    counter= counter + 1;
+ }
+ else {
+    counter = counter - 1;
+ }
