@@ -9,37 +9,53 @@ const items= [
     "do the laundry",
 ];
 
+let counter = 0
+
 function start() {
     const list = document.getElementById("list");
 
     for(let i=0; i< items.length; i++);
     {
         const li= document.createElement("li");
-        const checkbox = document.createElement("input");
-        checkbox.type = "checkbox";
-
         const span = document.createElement("span");
         span.innerText= " " + items[i];
+        
+       li.addEventListener ('click', (event) => {
+        if(span.style.textDecoration === "line-through")
+        {
+            span.style.textDecoration = "none";
+            counter --;
+        }
+        else {
+            span.style.textDecoration = "line-through";
+            counter ++;
+        }
+        
+        if(counter == items.length)
+        {
+            toggleText("message");
+        }
 
-        checkbox.onchange= function() {
-            if (checkbox.checked) {
-             span.style.textDecoration = "line-through";
-             } 
-             else {
-             span.style.textDecoration = "none";
-             }   
-        };
+       }
+    
+    );
+    
+    };
 
-        li.appendChild(checkbox);
         li.appendChild(span);
         li.appendChild(li);
-    }
-
 }
 
-if(checkbox.checked) {
-    counter= counter + 1;
- }
- else {
-    counter = counter - 1;
- }
+
+
+
+
+
+
+ /* logic from cook*/
+
+ function toggleText(id) {
+    const box = document.getElementById(id);
+
+    box.classList.toggle("show");
+}
