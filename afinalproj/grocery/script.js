@@ -1,4 +1,4 @@
-/* code based off of previous day. ai used to help identify bugs bc it was not origionally working*/
+/* code based off of a previous day. ai used to help identify bugs bc it was not origionally working*/
 
 const form = document.getElementById("checklist-form");
 const itemInput = document.getElementById("item-input");
