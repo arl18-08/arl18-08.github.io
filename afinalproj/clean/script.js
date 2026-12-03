@@ -39,11 +39,11 @@ function start() {
        }
     
     );
-    
-    };
-
-        li.appendChild(span);
+            li.appendChild(span);
         list.appendChild(li);
+    }
+
+
 }
 
 start();
