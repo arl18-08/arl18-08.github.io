@@ -14,7 +14,7 @@ let counter = 0
 function start() {
     const list = document.getElementById("list");
 
-    for(let i=0; i< items.length; i++);
+    for(let i=0; i< items.length; i++)
     {
         const li= document.createElement("li");
         const span = document.createElement("span");
